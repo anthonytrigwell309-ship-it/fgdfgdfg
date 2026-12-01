@@ -1,0 +1,39 @@
+name: SnowWars
+version: 1.0.0
+main: net.yourserver.snowwars.SnowWars
+api-version: "1.20"
+author: you
+
+commands:
+  snowman:
+    description: Add or remove a decorative snowman built from blocks
+    usage: /snowman <add|remove>
+  kits:
+    description: Give yourself a kit (crystal = diamond, cpvp = full netherite)
+    usage: /kits <crystal|cpvp>
+  mediakit:
+    description: Give yourself the media kit (full netherite CPvP gear + streamer tools)
+    usage: /mediakit
+  gameevent:
+    description: Start or stop a custom server event
+    usage: /gameevent <event> <start|stop>
+    permission: snowwars.event.manage
+  eventjoin:
+    description: Join whatever event is currently running
+    usage: /eventjoin
+  christmas:
+    description: Build or remove the block-built Christmas/New Year countdown kiosk
+    usage: /christmas <add|remove>
+  bots:
+    description: Add or remove PvP bots that roam and fight near spawn
+    usage: /bots <add [count]|remove [count|all]|list>
+    permission: snowwars.bots.manage
+  leaderboard:
+    description: Show the top kills, combining bots and real players
+    usage: /leaderboard
+
+permissions:
+  snowwars.event.manage:
+    default: op
+  snowwars.bots.manage:
+    default: op
